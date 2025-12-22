@@ -366,8 +366,8 @@ async def modify_doc_text(
     underline: bool = None,
     font_size: int = None,
     font_family: str = None,
-    text_color: Optional[ColorInput] = None,
-    background_color: Optional[ColorInput] = None,
+    text_color: Optional[str] = None,
+    background_color: Optional[str] = None,
 ) -> str:
     """
     Modifies text in a Google Doc - can insert/replace text and/or apply formatting in a single operation.
